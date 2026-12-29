@@ -1,7 +1,7 @@
-<p align="center"><a href="https://erickfcorrea.github.io/Tradutor/"><img src="docs/readme/banner.webp" alt="Tradutor: digite ou fale em português e leia em outro idioma" width="100%"></a></p>
+<p align="center"><a href="https://translatego.vercel.app/"><img src="docs/readme/banner.webp" alt="Tradutor: digite ou fale em português e leia em outro idioma" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://erickfcorrea.github.io/Tradutor/"><img src="https://img.shields.io/badge/Usar%20o%20tradutor-c98a2b?style=for-the-badge" alt="Usar o tradutor"></a>
+  <a href="https://translatego.vercel.app/"><img src="https://img.shields.io/badge/Usar%20o%20tradutor-c98a2b?style=for-the-badge" alt="Usar o tradutor"></a>
 </p>
 
 <p align="center">
